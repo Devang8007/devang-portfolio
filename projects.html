@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projects | Devang Sharma</title>
+  
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <div class="cursor-dot"></div>
+  <div class="cursor-outline"></div>
+
+  <div class="loader-wrapper">
+    <div class="loader"></div>
+  </div>
+
+  <div id="particles-js"></div>
+
+  <nav class="navbar">
+    <a href="index.html" class="logo text-gradient">&lt;Devang/&gt;</a>
+    <ul class="nav-links">
+      <li><a href="index.html" class="nav-link">Home</a></li>
+      <li><a href="about.html" class="nav-link">About</a></li>
+      <li><a href="education.html" class="nav-link">Education</a></li>
+      <li><a href="projects.html" class="nav-link active">Projects</a></li>
+      <li><a href="achievements.html" class="nav-link">Achievements</a></li>
+      <li><a href="contact.html" class="nav-link">Contact</a></li>
+    </ul>
+    <div style="display: flex; align-items: center;">
+      <button id="theme-toggle" class="theme-toggle" title="Toggle Theme">
+        <i class="fas fa-moon"></i>
+      </button>
+      <button class="mobile-menu-btn">
+        <i class="fas fa-bars"></i>
+      </button>
+    </div>
+  </nav>
+
+  <section id="projects">
+    <div class="container">
+      <h2 class="section-title text-gradient" data-aos="fade-down">My Projects</h2>
+      
+      <!-- Hardcoded Projects -->
+      <h3 style="font-size: 2rem; margin-bottom: 2rem;" data-aos="fade-right">Personal Projects</h3>
+      <div class="projects-grid" style="margin-bottom: 4rem;">
+        
+        <!-- Project 1 -->
+        <div class="project-card glass-card" data-aos="zoom-in">
+          <img src="https://images.unsplash.com/photo-1531746790731-6c08cd263438?auto=format&fit=crop&q=80&w=600" alt="AI Chatbot" class="project-img">
+          <h3 class="project-title">AI Chatbot</h3>
+          <div class="project-tags">
+            <span class="project-tag">React</span>
+            <span class="project-tag">Node.js</span>
+            <span class="project-tag">AI Integration</span>
+          </div>
+          <p class="project-desc">
+            Interactive AI-powered chatbot with a complete login system and modern UI. Helps users get instant answers using AI models.
+          </p>
+          <div class="project-links">
+            <a href="#" class="btn btn-outline"><i class="fab fa-github"></i> Code</a>
+            <a href="#" class="btn btn-primary"><i class="fas fa-external-link-alt"></i> Live</a>
+          </div>
+        </div>
+
+        <!-- Project 2 -->
+        <div class="project-card glass-card" data-aos="zoom-in" data-aos-delay="100">
+          <img src="https://images.unsplash.com/photo-1520340356584-f9917d1eea6f?auto=format&fit=crop&q=80&w=600" alt="Car Wash System" class="project-img">
+          <h3 class="project-title">Car Wash Service System</h3>
+          <div class="project-tags">
+            <span class="project-tag">MERN Stack</span>
+            <span class="project-tag">Admin Panel</span>
+          </div>
+          <p class="project-desc">
+            Online car wash booking system featuring slot management, user authentication, and a comprehensive admin panel for business management.
+          </p>
+          <div class="project-links">
+            <a href="#" class="btn btn-outline"><i class="fab fa-github"></i> Code</a>
+            <a href="#" class="btn btn-primary"><i class="fas fa-external-link-alt"></i> Live</a>
+          </div>
+        </div>
+
+        <!-- Project 3 -->
+        <div class="project-card glass-card" data-aos="zoom-in" data-aos-delay="200">
+          <img src="https://images.unsplash.com/photo-1573164713988-8665fc963095?auto=format&fit=crop&q=80&w=600" alt="Mock Interview Simulator" class="project-img">
+          <h3 class="project-title">Mock Interview Simulator</h3>
+          <div class="project-tags">
+            <span class="project-tag">JavaScript</span>
+            <span class="project-tag">AI/ML</span>
+            <span class="project-tag">WebRTC</span>
+          </div>
+          <p class="project-desc">
+            AI-based mock interview platform specifically designed for students to practice and improve their interview skills with real-time feedback.
+          </p>
+          <div class="project-links">
+            <a href="#" class="btn btn-outline"><i class="fab fa-github"></i> Code</a>
+            <a href="#" class="btn btn-primary"><i class="fas fa-external-link-alt"></i> Live</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Dynamic Projects loaded via AJAX -->
+      <h3 style="font-size: 2rem; margin-bottom: 2rem;" data-aos="fade-right">External API Projects</h3>
+      <p style="color: var(--text-muted); margin-bottom: 2rem;" data-aos="fade-right">Fetched dynamically using AJAX from JSONPlaceholder API.</p>
+      
+      <div id="dynamic-projects" class="projects-grid">
+        <!-- AJAX Loader inside the grid -->
+        <div id="projects-loader" class="ajax-loader">
+          <div class="ajax-spinner"></div>
+          <p style="margin-top: 1rem; color: var(--text-muted);">Loading projects...</p>
+        </div>
+        <!-- Projects will be appended here by ajax.js -->
+      </div>
+
+    </div>
+  </section>
+
+  <button class="scroll-top" title="Back to Top">
+    <i class="fas fa-arrow-up"></i>
+  </button>
+
+  <footer>
+    <div class="container">
+      <div class="social-icons">
+        <a href="https://github.com/Devang8007" target="_blank" class="social-icon" title="GitHub">
+          <i class="fab fa-github"></i>
+        </a>
+        <a href="https://www.linkedin.com/in/devang-sharma-94b4722b3/" target="_blank" class="social-icon" title="LinkedIn">
+          <i class="fab fa-linkedin-in"></i>
+        </a>
+        <a href="mailto:devangsharma1357@gmail.com" class="social-icon" title="Email">
+          <i class="fas fa-envelope"></i>
+        </a>
+      </div>
+      <p>&copy; 2026 Devang Sharma. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+  <script src="js/script.js"></script>
+  <script src="js/ajax.js"></script>
+</body>
+</html>

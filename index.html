@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Devang Sharma | Personal Portfolio</title>
+  <meta name="description" content="Personal portfolio of Devang Sharma - MCA Student and Full Stack Developer">
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <!-- AOS Animation CSS -->
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+  <!-- Custom Cursor -->
+  <div class="cursor-dot"></div>
+  <div class="cursor-outline"></div>
+
+  <!-- Loader -->
+  <div class="loader-wrapper">
+    <div class="loader"></div>
+  </div>
+
+  <!-- Toast Container -->
+  <div id="toast-container" class="toast-container"></div>
+
+  <!-- Particles Background -->
+  <div id="particles-js"></div>
+
+  <!-- Navigation -->
+  <nav class="navbar">
+    <a href="index.html" class="logo text-gradient">&lt;Devang/&gt;</a>
+
+    <ul class="nav-links">
+      <li><a href="index.html" class="nav-link active">Home</a></li>
+      <li><a href="about.html" class="nav-link">About</a></li>
+      <li><a href="education.html" class="nav-link">Education</a></li>
+      <li><a href="projects.html" class="nav-link">Projects</a></li>
+      <li><a href="achievements.html" class="nav-link">Achievements</a></li>
+      <li><a href="contact.html" class="nav-link">Contact</a></li>
+    </ul>
+
+    <div style="display: flex; align-items: center;">
+      <button id="theme-toggle" class="theme-toggle" title="Toggle Theme">
+        <i class="fas fa-moon"></i>
+      </button>
+      <button class="mobile-menu-btn">
+        <i class="fas fa-bars"></i>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section id="home">
+    <div class="container hero">
+      <div class="hero-content" data-aos="fade-right">
+        <h2>Hello, I'm</h2>
+        <h1 class="text-gradient">Devang Ashok Sharma</h1>
+        <div class="typed-text"></div>
+        <p>
+          Passionate MCA student with strong interest in full-stack web development, modern UI/UX, JavaScript
+          technologies, and innovative software solutions. Skilled in creating responsive and interactive applications
+          using MERN stack and frontend technologies.
+        </p>
+        <div class="hero-btns">
+          <a href="contact.html" class="btn btn-primary">
+            <i class="fas fa-paper-plane"></i> Hire Me
+          </a>
+          <!-- Put your resume file in the same folder and rename it to resume.pdf, or change "resume.pdf" below to your file's name -->
+          <a href="Devang_Resume.pdf" class="btn btn-outline" download>
+            <i class="fas fa-download"></i> Download Resume
+          </a>
+        </div>
+      </div>
+
+      <div class="hero-image-wrapper" data-aos="fade-left" data-aos-delay="200">
+        <div class="profile-img-container glass-panel">
+          <!-- Placeholder image. User will replace with their own. -->
+          <img
+            src="https://media-bom2-1.cdn.whatsapp.net/v/t61.24694-24/534425668_1525565728462141_3259677038170933458_n.jpg?ccb=11-4&oh=01_Q5Aa4gE8qGlxS2J9Z-dAYrYx07thyiXnpVqpGbFjoaEexr9GAA&oe=6A11B29F&_nc_sid=5e03e0&_nc_cat=111"
+            alt="Devang Sharma">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Scroll To Top Button -->
+  <button class="scroll-top" title="Back to Top">
+    <i class="fas fa-arrow-up"></i>
+  </button>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="social-icons">
+        <a href="https://github.com/Devang8007" target="_blank" class="social-icon" title="GitHub">
+          <i class="fab fa-github"></i>
+        </a>
+        <a href="https://www.linkedin.com/in/devang-sharma-94b4722b3/" target="_blank" class="social-icon"
+          title="LinkedIn">
+          <i class="fab fa-linkedin-in"></i>
+        </a>
+        <a href="mailto:devangsharma1357@gmail.com" class="social-icon" title="Email">
+          <i class="fas fa-envelope"></i>
+        </a>
+      </div>
+      <p>&copy; 2026 Devang Sharma. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+  <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+  <script src="js/script.js"></script>
+  <script src="js/ajax.js"></script>
+</body>
+
+</html>
